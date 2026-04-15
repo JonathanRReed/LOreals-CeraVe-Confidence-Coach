@@ -23,3 +23,8 @@ TailwindCSS for styling
 Shadcn UI for components
 
 Local state only — no backend required
+
+## License
+
+The source code in this repository is licensed under MIT. Brand names and
+trademarks are excluded. See [`LICENSE`](./LICENSE) and [`NOTICE.md`](./NOTICE.md).
