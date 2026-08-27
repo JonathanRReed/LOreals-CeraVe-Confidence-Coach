@@ -12,6 +12,8 @@ import MythCheck from '../islands/MythCheck';
 import ProgressTracker from '../islands/ProgressTracker';
 import ReminderSetup from '../islands/ReminderSetup';
 import '../styles/globals.css';
+
+const canonical = new URL(import.meta.env.BASE_URL.replace(/\/?$/, '/'), Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -23,6 +25,7 @@ import '../styles/globals.css';
 		<meta name="generator" content={Astro.generator} />
 		<title>CeraVe Confidence Coach - Build Your Skincare Routine</title>
 		<meta name="description" content="Get a personalized CeraVe skincare routine designed for your unique skin needs with evidence-based guidance." />
+		<link rel="canonical" href={canonical} />
 	</head>
 	<body class="antialiased">
 		<HeaderBrand />
