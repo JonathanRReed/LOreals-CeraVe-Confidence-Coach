@@ -1,30 +1,20 @@
-# Confidence Coach — CeraVe Prototype
+# CeraVe Confidence Coach
 
-## DEMO: THIS IS A PROTOTYPE
+A one-page skincare prototype for a Global Career Accelerator UX assignment with L'Oréal's CeraVe brand. It explores how first-time users might choose a routine without too many options or unrealistic expectations.
 
-## Why
+This is a student prototype, not a production service. State stays in the browser; there is no backend.
 
-Made for a project for the global carerr accelerator program working with L'Oréal for their brand CeraVe.
+## Develop
 
-## What
+The app uses Astro, React, TypeScript, and Tailwind CSS.
 
-A one-page Astro prototype designed to help first-time skincare users build a routine with confidence. Built for a UX research assignment focused on reducing overwhelm, unrealistic expectations, and fear of choosing the wrong product when starting skincare.
+```bash
+bun install
+bun run dev
+```
 
-## Stack
-
-Astro (one-page app with client islands)
-
-React/TS islands for interactive components
-
-CSS variables for branding and accessibility
-
-TailwindCSS for styling
-
-Shadcn UI for components
-
-Local state only — no backend required
+Use `bun run build` for production output and `bun run preview` to inspect it locally.
 
 ## License
 
-The source code in this repository is licensed under MIT. Brand names and
-trademarks are excluded. See [`LICENSE`](./LICENSE) and [`NOTICE.md`](./NOTICE.md).
+Source code uses [MIT](LICENSE). Brand names and trademarks are excluded. See [NOTICE.md](NOTICE.md).
