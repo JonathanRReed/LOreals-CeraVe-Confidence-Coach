@@ -47,7 +47,6 @@ export default function PlanDisplay() {
     }
   };
 
-  // Animate confidence score counting
   useEffect(() => {
     if (planData) {
       const targetScore = planData.confidence.score;
