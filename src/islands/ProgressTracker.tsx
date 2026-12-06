@@ -18,7 +18,6 @@ export default function ProgressTracker() {
 
   const symptoms = ['Redness', 'Dryness', 'Oiliness', 'Breakouts', 'Irritation', 'Improvement'];
 
-  // Calculate streak when check-ins change
   useEffect(() => {
     if (checkIns.length > 0) {
       const sortedCheckins = [...checkIns].sort((a, b) => b.day - a.day);
